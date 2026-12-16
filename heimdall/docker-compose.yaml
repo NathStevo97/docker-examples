@@ -9,5 +9,5 @@ services:
     volumes:
       - /opt/stacks/heimdall:/config
     ports:
-      - "${HEIMDALL_BIND_IP:-127.0.0.1}:80:80"
+      - "${HEIMDALL_BIND_IP:-127.0.0.1}:8080:80"
     restart: unless-stopped

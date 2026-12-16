@@ -1,2 +1,6 @@
 postgres/docker/pgdata/**
 .env
+
+# nginx proxy manager data and letsencrypt certs
+nginx_proxy_manager/data/**
+nginx_proxy_manager/letsencrypt/**
