@@ -1,6 +1,6 @@
 services:
   heimdall:
-    image: lscr.io/linuxserver/heimdall:2.8.4@sha256:6a1fcd0a144ec370c710b7897bae0be55aed83925f43ccd7c82d1a274ee423c2
+    image: lscr.io/linuxserver/heimdall:2.8.10@sha256:2d5eb10e7f7d04d5ffadf371efa01049000a0264ec9e4ca5a856fa71546455fa
     container_name: heimdall
     environment:
       - PUID=1000
